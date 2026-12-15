@@ -69,7 +69,7 @@ jupyter notebook silverstone_laptime.ipynb
 silverstone-laptime/
 ├── README.md                              # 프로젝트 설명 및 실행 방법 (이 파일)
 ├── silverstone_laptime.ipynb              # 메인 노트북: 문제 정의 → 전처리 → EDA → 모델링 → 해석 → 결론
-├── silverstone_laptime_presentation.pptx  # 발표 자료
+├── 기말 프로젝트 발표자료.pptx            # 발표 자료
 ├── extract_data.py                        # (선택) 데이터 생성 스크립트. 채점용 실행에는 필요 없음
 └── data/
     └── silverstone_laps.csv               # 랩 데이터 (0.26MB). 노트북이 읽는 유일한 데이터 파일
